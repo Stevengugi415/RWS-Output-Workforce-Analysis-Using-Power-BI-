@@ -31,4 +31,5 @@ If you’re hiring or know someone who is, let’s connect 🤝
 
 🔗 Check out the full dashboard using the link below: 👇
 https://lnkd.in/dXz_gWrK
+
 #DataAnalytics #PowerBI #DataAnalyst #DashboardDesign #BusinessIntelligence #OpenToWork #AnalyticsPortfolio #DataVisualization
